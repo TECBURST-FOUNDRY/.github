@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/TECBURST-FOUNDRY/.github/main/profile/images/banner.png" alt="TECBURST FOUNDRY: tools for game servers, homes and hardware" width="100%">
+  <img src="https://raw.githubusercontent.com/TECBURST-FOUNDRY/.github/main/profile/images/banner.png" alt="TECBURST FOUNDRY: Forged for fun. Built to last." width="100%">
 </p>
 
 <p align="center">
